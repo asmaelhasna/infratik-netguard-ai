@@ -1,0 +1,26 @@
+# Python environment
+ai-env/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Internal datasets
+ai_engine/data/raw/
+ai_engine/data/processed/
+
+# Model files
+*.joblib
+
+# Unrelated GitHub modernization files
+.github/modernize/
