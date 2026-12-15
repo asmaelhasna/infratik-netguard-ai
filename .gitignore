@@ -24,3 +24,17 @@ ai_engine/data/processed/
 
 # Unrelated GitHub modernization files
 .github/modernize/
+
+# Generated testing data
+ai_engine/data/testing/*.csv
+
+# Generated processed data
+ai_engine/data/processed/
+
+# Generated prediction reports
+ai_engine/reports/*
+!ai_engine/reports/.gitkeep
+
+# Generated AI models
+ai_engine/saved_models/*
+!ai_engine/saved_models/.gitkeep
